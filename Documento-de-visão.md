@@ -35,3 +35,27 @@ Data | Versão | Descrição | Autor
  * 6.2 Restrições de Implementação
  * 6.3 Restrições de Segurança
  * 6.4 Restrições de Uso
+
+
+***
+
+### 1. Introdução
+
+**1.1 Propósito**
+
+O documento tem como objetivo fazer uma ampla apresentação sobre o sistema de Alguel de Roupas, a fim de que se torne claro a proposta, funcionalidades, características e sua utilidade.
+
+**1.2 Escopo**
+
+Este documento aborda os pontos fundamentais para a elaboração, concepção e implantação de um sistema de controle e gerenciamento de alugueis de roupa, a fim de que os stackholders que não possuem conhecimento dos termos técnicos possam compreender claramente todos esses processos.
+
+**1.3 Definições, acrônimos e abreviações**
+
+**1.4 Referências**
+
+**1.5 Visão Geral**
+O presente documento define o problema a ser resolvido. Trazendo a descrição do problema, uma visão geral do produto, a descrição dos envolvidos e também dos usuários, também fazendo uma breve descrição dos recursos do sistema e  as restrições de design, restrições operacionais e regulamentares.
+
+
+***
+### 2. Posicionamento
