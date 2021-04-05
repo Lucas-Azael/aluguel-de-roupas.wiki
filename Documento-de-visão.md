@@ -59,3 +59,6 @@ O presente documento define o problema a ser resolvido. Trazendo a descrição d
 
 ***
 ### 2. Posicionamento
+
+**2.1 Oportunidade de negócio**
+
